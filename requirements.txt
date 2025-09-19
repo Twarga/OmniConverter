@@ -1,0 +1,7 @@
+Pillow
+moviepy
+ttkbootstrap
+pydub
+Piexif
+mutagen
+pyinstaller
