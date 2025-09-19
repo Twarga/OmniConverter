@@ -1,19 +1,24 @@
-# OmniConverter
+# OmniConverter ✨
 
-## Universal Media Converter
+## Universal Media Converter 🚀
 
 OmniConverter is a versatile desktop application built with Python's Tkinter and ttkbootstrap, designed to simplify your media conversion tasks. It provides a user-friendly graphical interface to convert images, videos, and audio files between various formats, with advanced options for resizing, compression, and metadata editing.
 
-## Features
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-lightgrey?style=for-the-badge)
+![ttkbootstrap](https://img.shields.io/badge/Theme-ttkbootstrap-purple?style=for-the-badge)
+![FFmpeg](https://img.shields.io/badge/Media%20Engine-FFmpeg-green?style=for-the-badge)
 
-*   **Image Conversion:**
+## Features 🌟
+
+*   **Image Conversion:** 🖼️
     *   Convert images between JPEG, PNG, WEBP, GIF, BMP, and TIFF formats.
     *   Adjust image quality for JPEG/WEBP formats.
     *   Resize images to custom width and height without cropping.
     *   Optimize image file size (for PNG, JPEG, WEBP).
     *   Edit EXIF metadata (Make, Model, DateTimeOriginal).
 
-*   **Video Conversion:**
+*   **Video Conversion:** 🎬
     *   Convert videos between MP4, AVI, MOV, MKV, and OGV formats.
     *   Resize videos to custom width and height.
     *   Adjust video bitrate for compression.
@@ -21,20 +26,20 @@ OmniConverter is a versatile desktop application built with Python's Tkinter and
     *   Change aspect ratio.
     *   Trim videos by specifying start and end times.
 
-*   **Audio Conversion:**
+*   **Audio Conversion:** 🎧
     *   Convert audio files between MP3, WAV, FLAC, and OGG formats.
     *   Adjust audio bitrate for compression.
     *   Edit common audio metadata (title, artist, album, genre, date).
 
-*   **Batch Processing:**
+*   **Batch Processing:** 📦
     *   All settings apply to all selected files, enabling efficient batch conversions.
     *   Automatic output file renaming to prevent overwrites (e.g., `filename_1.ext`).
 
-*   **User-Friendly Interface:**
+*   **User-Friendly Interface:** ✨
     *   Modern and intuitive interface powered by `ttkbootstrap`.
     *   Separate tabs for Image, Video, and Audio conversions.
 
-## Installation
+## Installation 💻
 
 To set up and run OmniConverter on your local machine, follow these steps:
 
@@ -47,10 +52,9 @@ To set up and run OmniConverter on your local machine, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/OmniConverter.git
+    git clone https://github.com/Twarga/OmniConverter.git
     cd OmniConverter
     ```
-    *(Note: Replace `https://github.com/your-username/OmniConverter.git` with the actual repository URL if it's hosted on GitHub or similar.)*
 
 2.  **Create and activate a virtual environment:**
     ```bash
@@ -70,7 +74,7 @@ To set up and run OmniConverter on your local machine, follow these steps:
     pip install -r requirements.txt
     ```
 
-## Usage
+## Usage ▶️
 
 To run the OmniConverter application, activate your virtual environment and execute the `main.py` script:
 
@@ -89,7 +93,7 @@ python3 main.py
 5.  **Edit Metadata (Optional):** Click "Edit [Media Type] Metadata" to open a separate window and modify file metadata.
 6.  **Convert:** Click "Convert Images/Videos/Audios" to start the conversion process. Progress will be shown in the progress bar.
 
-## Packaging for Distribution
+## Packaging for Distribution 📦
 
 You can package OmniConverter into standalone executables for easier distribution using `PyInstaller`.
 
@@ -139,14 +143,14 @@ pyinstaller --noconfirm --onefile --windowed --add-data "venv\Lib\site-packages\
 *   Note the use of backslashes `\` for paths in Windows.
 *   The executable will be in the `dist\` directory.
 
-## Screenshots
+## Screenshots 📸
 
 *(Please add screenshots of the application here to showcase its interface and functionality.)*
 
-## License
+## License 📄
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Contributing
+## Contributing 🤝
 
 Contributions are welcome! Please feel free to submit pull requests or open issues.
